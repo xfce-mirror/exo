@@ -20,11 +20,11 @@ msgstr ""
 
 #: exo/exo-cell-renderer-icon.c:138
 msgid "Follow state"
-msgstr "Күйін сақтау"
+msgstr "Қалып-күйге сай көрсету"
 
 #: exo/exo-cell-renderer-icon.c:139
 msgid "Render differently based on the selection state."
-msgstr "Ерекшеленгеннің күйіне байланысты өндеу."
+msgstr "Таңдалғанына қарай әртүрлі рендерлеу."
 
 #: exo/exo-cell-renderer-icon.c:160
 msgid "Icon"
@@ -32,7 +32,7 @@ msgstr "Таңбаша"
 
 #: exo/exo-cell-renderer-icon.c:161
 msgid "The icon to render."
-msgstr "Өнделетін таңбаша."
+msgstr "Рендерленетін таңбаша."
 
 #: exo/exo-cell-renderer-icon.c:179
 msgid "GIcon"
@@ -40,7 +40,7 @@ msgstr "GIcon"
 
 #: exo/exo-cell-renderer-icon.c:180
 msgid "The GIcon to render."
-msgstr "Өнделетін GIcon."
+msgstr "Рендерленетін GIcon."
 
 #: exo/exo-cell-renderer-icon.c:201
 msgid "size"
@@ -48,32 +48,32 @@ msgstr "өлшемі"
 
 #: exo/exo-cell-renderer-icon.c:202
 msgid "The size of the icon to render in pixels."
-msgstr "Өнделетін таңбашаның пиксельдегі өлшемі."
+msgstr "Рендерленетін таңбашаның пиксельмен берілген өлшемі."
 
 #: exo/exo-gdk-pixbuf-extensions.c:787
 #, c-format
 msgid "Failed to open file \"%s\": %s"
-msgstr "\"%s\" файлын ашу мүмкін емес: %s"
+msgstr "«%s» файлын ашу сәтсіз аяқталды: %s"
 
 #: exo/exo-gdk-pixbuf-extensions.c:855
 #, c-format
 msgid "Failed to read file \"%s\": %s"
-msgstr "\"%s\" файлын оқу мүмкін емес: %s"
+msgstr "«%s» файлын оқу сәтсіз аяқталды: %s"
 
 #: exo/exo-gdk-pixbuf-extensions.c:896
 #, c-format
 msgid "Failed to load image \"%s\": Unknown reason, probably a corrupt image file"
-msgstr "\"%s\" суретін жүктеу мүмкін емес: Себебі белгісіз, мүмкін, ол файл зақымдалған"
+msgstr "«%s» суретін жүктеу сәтсіз аяқталды. Себебі белгісіз. Сурет файлы зақымдалған болуы мүмкін"
 
 #: exo/exo-gtk-extensions.c:236
 #, c-format
 msgid "Failed to open \"%s\"."
-msgstr "\"%s\" ашу сәтсіз аяқталды."
+msgstr "«%s» ашу сәтсіз аяқталды."
 
 #. EXO_ICON_CHOOSER_CONTEXT_ACTIONS
 #: exo/exo-icon-chooser-dialog.c:104
 msgid "Action Icons"
-msgstr "Әрекеттер таңбашалары"
+msgstr "Әрекет таңбашалары"
 
 #. EXO_ICON_CHOOSER_CONTEXT_ANIMATIONS
 #: exo/exo-icon-chooser-dialog.c:106
@@ -83,7 +83,7 @@ msgstr "Анимациялар"
 #. EXO_ICON_CHOOSER_CONTEXT_APPLICATIONS
 #: exo/exo-icon-chooser-dialog.c:108
 msgid "Application Icons"
-msgstr "Қолданбалар таңбашалары"
+msgstr "Қолданба таңбашалары"
 
 #. EXO_ICON_CHOOSER_CONTEXT_CATEGORIES
 #: exo/exo-icon-chooser-dialog.c:110
@@ -93,7 +93,7 @@ msgstr "Мәзір таңбашалары"
 #. EXO_ICON_CHOOSER_CONTEXT_DEVICES
 #: exo/exo-icon-chooser-dialog.c:112
 msgid "Device Icons"
-msgstr "Құрылғылар таңбашалары"
+msgstr "Құрылғы таңбашалары"
 
 #. EXO_ICON_CHOOSER_CONTEXT_EMBLEMS
 #: exo/exo-icon-chooser-dialog.c:114
@@ -108,12 +108,12 @@ msgstr "Смайликтер"
 #. EXO_ICON_CHOOSER_CONTEXT_MIME_TYPES
 #: exo/exo-icon-chooser-dialog.c:118
 msgid "File Type Icons"
-msgstr "Файл түрлердің таңбашалары"
+msgstr "Файл түрлерінің таңбашалары"
 
 #. EXO_ICON_CHOOSER_CONTEXT_PLACES
 #: exo/exo-icon-chooser-dialog.c:120
 msgid "Location Icons"
-msgstr "Орналасудың таңбашалары"
+msgstr "Орын таңбашалары"
 
 #. EXO_ICON_CHOOSER_CONTEXT_STATUS
 #: exo/exo-icon-chooser-dialog.c:122
@@ -123,7 +123,7 @@ msgstr "Қалып-күй таңбашалары"
 #. EXO_ICON_CHOOSER_CONTEXT_STOCK
 #: exo/exo-icon-chooser-dialog.c:124
 msgid "Stock Icons"
-msgstr "Әдеттегі таңбашалар"
+msgstr "Стандартты таңбашалар"
 
 #. EXO_ICON_CHOOSER_CONTEXT_OTHER
 #: exo/exo-icon-chooser-dialog.c:126
@@ -148,7 +148,7 @@ msgstr "Таңбашасыз"
 #. setup the context combo box
 #: exo/exo-icon-chooser-dialog.c:204
 msgid "Select _icon from:"
-msgstr "Таңба_шаны қайдан алу:"
+msgstr "Таңба_шаны таңдау көзі:"
 
 #. search filter
 #: exo/exo-icon-chooser-dialog.c:220
@@ -165,7 +165,7 @@ msgstr "Бағандар аралығы"
 
 #: exo/exo-icon-view.c:704
 msgid "Space which is inserted between grid column"
-msgstr "Тор бағандарының арасындағы аралық"
+msgstr "Тор бағандарының аралығы"
 
 #: exo/exo-icon-view.c:720
 msgid "Number of columns"
@@ -181,47 +181,47 @@ msgstr "Іздеуді іске қосу"
 
 #: exo/exo-icon-view.c:736
 msgid "View allows user to search through columns interactively"
-msgstr "Көрініс пайдаланушыға бағандардан интерактивті іздеуге мүмкіндік береді"
+msgstr "Көріністе бағандар бойынша интерактивті іздеуге болады"
 
 #: exo/exo-icon-view.c:753
 msgid "Width for each item"
-msgstr "Әр элемент ені"
+msgstr "Әр элементтің ені"
 
 #: exo/exo-icon-view.c:754
 msgid "The width used for each item"
-msgstr "Әр элемент ені ретінде алынатын ен"
+msgstr "Әр элемент үшін қолданылатын ен"
 
 #: exo/exo-icon-view.c:772
 msgid "Layout mode"
-msgstr "Парақ бағдарлауы"
+msgstr "Орналасу режимі"
 
 #: exo/exo-icon-view.c:773
 msgid "The layout mode"
-msgstr "Парақ бағдарлауы"
+msgstr "Орналасу режимі"
 
 #: exo/exo-icon-view.c:789
 msgid "Margin"
-msgstr "Шет"
+msgstr "Шет өрісі"
 
 #: exo/exo-icon-view.c:790
 msgid "Space which is inserted at the edges of the icon view"
-msgstr "Таңбаша көрінісінде бұрыштардағы орын"
+msgstr "Таңбашалар көрінісінің жиектеріндегі бос орын"
 
 #: exo/exo-icon-view.c:806
 msgid "Markup column"
-msgstr "Белгі бағаны"
+msgstr "Белгілеу бағаны"
 
 #: exo/exo-icon-view.c:807
 msgid "Model column used to retrieve the text if using Pango markup"
-msgstr "Pango markup қолданып мәтінді алу үшін модель бағаны"
+msgstr "Pango белгілеуі қолданылғанда мәтін алынатын модель бағаны"
 
 #: exo/exo-icon-view.c:821
 msgid "Icon View Model"
-msgstr "Таңбашалар көрінісі"
+msgstr "Таңбашалар көрінісінің моделі"
 
 #: exo/exo-icon-view.c:822
 msgid "The model for the icon view"
-msgstr "Таңбашалар көрініс түрі"
+msgstr "Таңбашалар көрінісіне арналған модель"
 
 #: exo/exo-icon-view.c:835
 msgid "Orientation"
@@ -230,7 +230,7 @@ msgstr "Бағдары"
 #: exo/exo-icon-view.c:836
 msgid ""
 "How the text and icon of each item are positioned relative to each other"
-msgstr "Мәтін мен таңбаша өзара орналасуын көрсетеді"
+msgstr "Әр элементтің мәтіні мен таңбашасының бір-біріне қатысты орналасуы"
 
 #: exo/exo-icon-view.c:852
 msgid "Pixbuf column"
@@ -238,7 +238,7 @@ msgstr "Pixbuf бағаны"
 
 #: exo/exo-icon-view.c:853
 msgid "Model column used to retrieve the icon pixbuf from"
-msgstr "Таңбаша алынатын баған"
+msgstr "Таңбашаның pixbuf деректері алынатын модель бағаны"
 
 #: exo/exo-icon-view.c:870
 msgid "Icon column"
@@ -247,7 +247,7 @@ msgstr "Таңбашалар бағаны"
 #: exo/exo-icon-view.c:871
 msgid ""
 "Model column used to retrieve the absolute path of an image file to render"
-msgstr "Өңдеу үшін сурет файлының абсолютті орналасу жолын алу үшін қолданылатын модель бағаны"
+msgstr "Рендерленетін сурет файлының абсолютті жолы алынатын модель бағаны"
 
 #: exo/exo-icon-view.c:886
 msgid "Reorderable"
@@ -255,15 +255,15 @@ msgstr "Қайта реттелетін"
 
 #: exo/exo-icon-view.c:887
 msgid "View is reorderable"
-msgstr "Көрініс қайта реттеледі"
+msgstr "Көріністегі элементтердің ретін өзгертуге болады"
 
 #: exo/exo-icon-view.c:902
 msgid "Row Spacing"
-msgstr "Жол арасындағы орын"
+msgstr "Жолдар аралығы"
 
 #: exo/exo-icon-view.c:903
 msgid "Space which is inserted between grid rows"
-msgstr "Тор жолдары арасындағы орын"
+msgstr "Тор жолдарының аралығы"
 
 #: exo/exo-icon-view.c:917
 msgid "Search Column"
@@ -271,33 +271,33 @@ msgstr "Іздеу бағаны"
 
 #: exo/exo-icon-view.c:918
 msgid "Model column to search through when searching through item"
-msgstr "Элемент іздегенді қолданылатын модель баған"
+msgstr "Элементті іздеу кезінде қаралатын модель бағаны"
 
 #: exo/exo-icon-view.c:932
 msgid "Selection mode"
-msgstr "Ерекшелеу түрі"
+msgstr "Таңдау режимі"
 
 #: exo/exo-icon-view.c:933
 msgid "The selection mode"
-msgstr "Ерекшелеудің түрі"
+msgstr "Таңдау режимі"
 
 #: exo/exo-icon-view.c:948 exo/exo-tree-view.c:167
 msgid "Single Click"
-msgstr "Бірлік шерту"
+msgstr "Бір рет шерту"
 
 #: exo/exo-icon-view.c:949 exo/exo-tree-view.c:168
 msgid "Whether the items in the view can be activated with single clicks"
-msgstr "Көріністегі элементтер бірлік шертумен белсендіріледі"
+msgstr "Көріністегі элементтерді бір рет шертіп белсендіру мүмкіндігі"
 
 #: exo/exo-icon-view.c:965 exo/exo-tree-view.c:184
 msgid "Single Click Timeout"
-msgstr "Бірлік шерту уақыты"
+msgstr "Бір рет шерту режиміндегі күту уақыты"
 
 #: exo/exo-icon-view.c:966 exo/exo-tree-view.c:185
 msgid ""
 "The amount of time after which the item under the mouse cursor will be "
 "selected automatically in single click mode"
-msgstr "Бірлік шерту кезіндегі тышқан курсорының астындағы элементті автобелсендірілу уақыты"
+msgstr "Бір рет шерту режимінде тышқан курсорының астындағы элемент автоматты түрде таңдалғанға дейінгі уақыт"
 
 #: exo/exo-icon-view.c:981
 msgid "Spacing"
@@ -305,7 +305,7 @@ msgstr "Аралығы"
 
 #: exo/exo-icon-view.c:982
 msgid "Space which is inserted between cells of an item"
-msgstr "Элемент ұяшықтары арасындағы бос орын"
+msgstr "Элемент ұяшықтарының аралығы"
 
 #: exo/exo-icon-view.c:997
 msgid "Text column"
@@ -313,15 +313,15 @@ msgstr "Мәтін бағаны"
 
 #: exo/exo-icon-view.c:998
 msgid "Model column used to retrieve the text from"
-msgstr "Мәтін алынатын баған"
+msgstr "Мәтін алынатын модель бағаны"
 
 #: exo/exo-thumbnail-preview.c:92
 msgid "Preview"
-msgstr "Алдын-ала қарау"
+msgstr "Алдын ала қарау"
 
 #: exo/exo-thumbnail-preview.c:116 exo/exo-thumbnail-preview.c:260
 msgid "No file selected"
-msgstr "Ешбір файл ерекшеленбеген"
+msgstr "Файл таңдалмаған"
 
 #: exo/exo-thumbnail-preview.c:278
 msgid "Block Device"
@@ -329,7 +329,7 @@ msgstr "Блоктық құрылғы"
 
 #: exo/exo-thumbnail-preview.c:283
 msgid "Character Device"
-msgstr "Символық құрылғы"
+msgstr "Таңбалық құрылғы"
 
 #: exo/exo-thumbnail-preview.c:288
 msgid "Folder"
@@ -370,24 +370,24 @@ msgstr "Орындалатын файлдар"
 
 #: exo-desktop-item-edit/exo-die-command-entry.c:287
 msgid "Perl Scripts"
-msgstr "Perl скриптері"
+msgstr "Perl скрипттері"
 
 #: exo-desktop-item-edit/exo-die-command-entry.c:293
 msgid "Python Scripts"
-msgstr "Python скриптері"
+msgstr "Python скрипттері"
 
 #: exo-desktop-item-edit/exo-die-command-entry.c:299
 msgid "Ruby Scripts"
-msgstr "Ruby скриптері"
+msgstr "Ruby скрипттері"
 
 #: exo-desktop-item-edit/exo-die-command-entry.c:305
 msgid "Shell Scripts"
-msgstr "Shell скриптері"
+msgstr "Қоршам скрипттері"
 
 #: exo-desktop-item-edit/exo-die-desktop-model.c:283
 #, c-format
 msgid "Create Launcher <b>%s</b>"
-msgstr "<b>%s</b> жөнелткішін жасау"
+msgstr "<b>%s</b> іске қосқышын жасау"
 
 #. TRANSLATORS: Label in "Create Launcher"/"Create Link" dialog, make sure to
 #. avoid mnemonic conflicts
@@ -399,7 +399,7 @@ msgstr "_Аты:"
 #. avoid mnemonic conflicts
 #: exo-desktop-item-edit/exo-die-editor.c:315
 msgid "C_omment:"
-msgstr "А_нықтамасы:"
+msgstr "Түсінікте_ме:"
 
 #. TRANSLATORS: Label in "Create Launcher" dialog, make sure to avoid mnemonic
 #. conflicts
@@ -443,14 +443,14 @@ msgstr "Опциялар:"
 #. and xfce4-panel.
 #: exo-desktop-item-edit/exo-die-editor.c:445
 msgid "Use _startup notification"
-msgstr "Қос_ылу хабарламасын қолдану"
+msgstr "Іске қос_у туралы хабарландыруды қолдану"
 
 #: exo-desktop-item-edit/exo-die-editor.c:446
 msgid ""
 "Select this option to enable startup notification when the command is run "
 "from the file manager or the menu. Not every application supports startup "
 "notification."
-msgstr "Бұл опцияны таңдасаңыз, команда файлдар басқарушы не мәзірден орындалған кезде хабарлама көрсетіледі. Қосылу хабарламасын әрбір қолданба қолдай бермейді."
+msgstr "Команда файл басқарушысынан немесе мәзірден орындалғанда іске қосу туралы хабарландыруды көрсету үшін осы опцияны таңдаңыз. Мұндай хабарландыруды барлық қолданба қолдай бермейді."
 
 #. TRANSLATORS: Check button label in "Create Launcher" dialog, make sure to
 #. avoid mnemonic conflicts
@@ -462,7 +462,7 @@ msgstr "Т_ерминалда орындау"
 
 #: exo-desktop-item-edit/exo-die-editor.c:463
 msgid "Select this option to run the command in a terminal window."
-msgstr "Бұл опцияны таңдасаңыз, команда терминалда орындалады."
+msgstr "Команданы терминал терезесінде орындау үшін осы опцияны таңдаңыз."
 
 #. allocate the icon chooser dialog
 #: exo-desktop-item-edit/exo-die-editor.c:622
@@ -481,24 +481,24 @@ msgstr "Жұмыс бумасын таңдаңыз"
 
 #: exo-desktop-item-edit/exo-die-utils.c:208
 msgid "File location is not a regular file or directory"
-msgstr "Файл орналасуы кәдімгі файл не бума емес"
+msgstr "Көрсетілген орында кәдімгі файл да, бума да жоқ"
 
 #. --- constants ---
 #: exo-desktop-item-edit/main.c:57
 msgid "Create Launcher"
-msgstr "Жөнелткішті жасау"
+msgstr "Іске қосқыш жасау"
 
 #: exo-desktop-item-edit/main.c:57
 msgid "Create Link"
-msgstr "Сілтемені жасау"
+msgstr "Сілтеме жасау"
 
 #: exo-desktop-item-edit/main.c:57
 msgid "Create Directory"
-msgstr "Буманы жасау"
+msgstr "Бума жасау"
 
 #: exo-desktop-item-edit/main.c:58
 msgid "Edit Launcher"
-msgstr "Жөнелткішті түзету"
+msgstr "Іске қосқышты түзету"
 
 #: exo-desktop-item-edit/main.c:58
 msgid "Edit Link"
@@ -510,39 +510,39 @@ msgstr "Буманы түзету"
 
 #: exo-desktop-item-edit/main.c:84
 msgid "Create a new desktop file in the given directory"
-msgstr "Көрсетілген бумада жаңа жұмыс үстел файлын жасау"
+msgstr "Көрсетілген бумада жаңа .desktop файлын жасау"
 
 #: exo-desktop-item-edit/main.c:85
 msgid "Type of desktop file to create (Application or Link)"
-msgstr "Жасалынатын desktop файлдың түрі (қолданба не сілтеме)"
+msgstr "Жасалатын .desktop файлының түрі (Application немесе Link)"
 
 #: exo-desktop-item-edit/main.c:86
 msgid "Preset name when creating a desktop file"
-msgstr "Desktop файлын жасауда алдын-ала орнатылған аты"
+msgstr ".desktop файлын жасағанда алдын ала орнатылатын атау"
 
 #: exo-desktop-item-edit/main.c:87
 msgid "Preset comment when creating a desktop file"
-msgstr "Desktop файлын жасауда алдын-ала орнатылған түсіндірме"
+msgstr ".desktop файлын жасағанда алдын ала орнатылатын түсініктеме"
 
 #: exo-desktop-item-edit/main.c:88
 msgid "Preset command when creating a launcher"
-msgstr "Жөнелткішті жасауда алдын-ала орнатылған команда"
+msgstr "Іске қосқыш жасағанда алдын ала орнатылатын команда"
 
 #: exo-desktop-item-edit/main.c:89
 msgid "Preset URL when creating a link"
-msgstr "Сілтемені жасауда алдын-ала орнатылған URL-ы"
+msgstr "Сілтеме жасағанда алдын ала орнатылатын URL"
 
 #: exo-desktop-item-edit/main.c:90
 msgid "Preset icon when creating a desktop file"
-msgstr "Desktop файлын жасауда алдын-ала орнатылған таңбаша"
+msgstr ".desktop файлын жасағанда алдын ала орнатылатын таңбаша"
 
 #: exo-desktop-item-edit/main.c:91
 msgid "Print the final saved URI after creating or editing the file"
-msgstr "Файлды жасау немесе түзетуден кейін нәтижелік URI басып шығару"
+msgstr "Файлды жасағаннан немесе түзеткеннен кейін сақталған соңғы URI мәнін шығару"
 
 #: exo-desktop-item-edit/main.c:92
 msgid "Print version information and exit"
-msgstr "Нұсқа ақпаратын шығару мен шығу"
+msgstr "Нұсқа туралы ақпаратты шығарып, жұмысты аяқтау"
 
 #. initialize Gtk+
 #: exo-desktop-item-edit/main.c:174
@@ -556,11 +556,11 @@ msgstr "Дисплейді ашу сәтсіз аяқталды"
 
 #: exo-desktop-item-edit/main.c:200 exo-open/main.c:771
 msgid "os-cillation e.K. All rights reserved."
-msgstr "os-cillation e.K. Барлық құқықтары қорғалған."
+msgstr "os-cillation e.K. Барлық құқықтар қорғалған."
 
 #: exo-desktop-item-edit/main.c:202 exo-open/main.c:773
 msgid "The Xfce development team. All rights reserved."
-msgstr "Xfce өндіру тобы. Барлық құқықтары қорғалған."
+msgstr "Xfce әзірлеушілер тобы. Барлық құқықтар қорғалған."
 
 #: exo-desktop-item-edit/main.c:204 exo-open/main.c:775
 msgid "Written by Benedikt Meurer <benny@xfce.org>."
@@ -574,44 +574,44 @@ msgid ""
 "the GNU Lesser General Public License which can be found in the\n"
 "%s source package.\n"
 "\n"
-msgstr "%s ЕШҚАНДАЙ КЕПІЛДЕМЕСІЗ таратылады,\nСіз %s көшірмелерін %s  бастапқы код дестесінен табылатын\nGNU Lesser General Public License аясында тарата аласыз.\n\n"
+msgstr "%s ЕШҚАНДАЙ КЕПІЛДІКСІЗ таратылады.\n%s көшірмелерін GNU Lesser General Public License\nшарттарына сәйкес қайта таратуға болады. Лицензия мәтіні\n%s бастапқы код дестесінде берілген.\n\n"
 
 #: exo-desktop-item-edit/main.c:209 exo-open/main.c:781
 #, c-format
 msgid "Please report bugs to <%s>.\n"
-msgstr "Ақаулықтар жөнінде хабарлаңыз: <%s>.\n"
+msgstr "Ақаулар туралы <%s> адресіне хабарлаңыз.\n"
 
 #: exo-desktop-item-edit/main.c:216
 msgid "No file/folder specified"
-msgstr "Ешбір файл/бума көрсетілмеген"
+msgstr "Файл да, бума да көрсетілмеген"
 
 #: exo-desktop-item-edit/main.c:281
 #, c-format
 msgid "Failed to load contents from \"%s\": %s"
-msgstr "\"%s\" ішінен құраманы жүктеу мүмкін емес: %s"
+msgstr "«%s» мазмұнын жүктеу сәтсіз аяқталды: %s"
 
 #: exo-desktop-item-edit/main.c:286
 #, c-format
 msgid "The file \"%s\" contains no data"
-msgstr "\"%s\" файлында мәлімет жоқ"
+msgstr "«%s» файлында деректер жоқ"
 
 #. failed to parse the file
 #: exo-desktop-item-edit/main.c:299
 #, c-format
 msgid "Failed to parse contents of \"%s\": %s"
-msgstr "\"%s\" құрамасын өндеу мүмкін емес: %s"
+msgstr "«%s» мазмұнын талдау сәтсіз аяқталды: %s"
 
 #. we cannot continue without a type
 #: exo-desktop-item-edit/main.c:311
 #, c-format
 msgid "File \"%s\" has no type key"
-msgstr "\"%s\" файлында түр кілті жоқ"
+msgstr "«%s» файлында Type кілті жоқ"
 
 #. tell the user that we don't support the type
 #: exo-desktop-item-edit/main.c:321
 #, c-format
 msgid "Unsupported desktop file type \"%s\""
-msgstr "Қолдауы жоқ desktop \"%s\" файл түрі"
+msgstr "«%s» түріндегі .desktop файлына қолдау көрсетілмейді"
 
 #. add the "Help" button
 #: exo-desktop-item-edit/main.c:341
@@ -630,17 +630,17 @@ msgstr "_Сақтау"
 #. create failed, ask the user to specify a file name
 #: exo-desktop-item-edit/main.c:536
 msgid "Choose filename"
-msgstr "Файл атын таңдаңыз"
+msgstr "Файл атауын таңдаңыз"
 
 #: exo-desktop-item-edit/main.c:662
 #, c-format
 msgid "Failed to create \"%s\"."
-msgstr "\"%s\" жасау сәтсіз."
+msgstr "«%s» жасау сәтсіз аяқталды."
 
 #: exo-desktop-item-edit/main.c:662
 #, c-format
 msgid "Failed to save \"%s\"."
-msgstr "\"%s\" сақтау сәтсіз."
+msgstr "«%s» сақтау сәтсіз аяқталды."
 
 #: exo-open/main.c:213
 msgid "Usage: exo-open [URLs...]"
@@ -652,29 +652,29 @@ msgstr "       exo-open --launch ТҮРІ [ПАРАМЕТРЛЕР...]"
 
 #: exo-open/main.c:216
 msgid "  -?, --help                          Print this help message and exit"
-msgstr "  -?, --help                          Осы көмек ақпаратын шығару мен шығу"
+msgstr "  -?, --help                          Осы анықтаманы шығарып, жұмысты аяқтау"
 
 #: exo-open/main.c:217
 msgid ""
 "  -V, --version                       Print version information and exit"
-msgstr "  -V, --version                       Нұсқа ақпаратын шығару мен шығу"
+msgstr "  -V, --version                       Нұсқа туралы ақпаратты шығарып, жұмысты аяқтау"
 
 #: exo-open/main.c:219
 msgid ""
 "  --launch TYPE [PARAMETERs...]       Launch the preferred application of\n"
 "                                      TYPE with the optional PARAMETERs, where\n"
 "                                      TYPE is one of the following values."
-msgstr "  --launch ТҮР [ПАРАМЕТРлер...]    ТҮРдің таңдамалы қолданбасын\n                                      міндетті емес ПАРАМЕТРмен жөнелту, бұл жердегі\n                                      ТҮР - төмендегі мәндердің біреуі."
+msgstr "  --launch ТҮР [ПАРАМЕТРЛЕР...]       Көрсетілген ТҮР үшін таңдаулы қолданбаны\n                                      қосымша ПАРАМЕТРЛЕРМЕН іске қосу. ТҮР\n                                      төмендегі мәндердің бірін қабылдайды."
 
 #: exo-open/main.c:223
 msgid ""
 "  --working-directory DIRECTORY       Default working directory for applications\n"
 "                                      when using the --launch option."
-msgstr "  --working-directory БУМА         --launch опциясымен қолданылатын қолданбалар\n                                      үшін негізгі жұмыс бумасы."
+msgstr "  --working-directory БУМА            --launch опциясын қолданғанда қолданбаларға\n                                      арналған бастапқы жұмыс бумасы."
 
 #: exo-open/main.c:226
 msgid "The following TYPEs are supported for the --launch command:"
-msgstr "Келесі ТҮРлерге ғана --launch командасында қолдау бар:"
+msgstr "--launch командасы мына түрлерді қолдайды:"
 
 #. Note to Translators: Do not translate the TYPEs (WebBrowser, MailReader,
 #. TerminalEmulator),
@@ -685,7 +685,7 @@ msgid ""
 "  MailReader       - The preferred Mail Reader.\n"
 "  FileManager      - The preferred File Manager.\n"
 "  TerminalEmulator - The preferred Terminal Emulator."
-msgstr "  WebBrowser       - Таңдамалы веб браузер.\n  MailReader       - Таңдамалы пошта қолданбасы.\n  FileManager      - Таңдамалы файлдар басқарушысы.\n  TerminalEmulator - Таңдамалы терминал эмуляторы."
+msgstr "  WebBrowser       - Таңдаулы веб-браузер.\n  MailReader       - Таңдаулы пошта қолданбасы.\n  FileManager      - Таңдаулы файл басқарушысы.\n  TerminalEmulator - Таңдаулы терминал эмуляторы."
 
 #: exo-open/main.c:237
 msgid ""
@@ -694,24 +694,24 @@ msgid ""
 "option, you can select which preferred application you want to run, and\n"
 "pass additional parameters to the application (i.e. for TerminalEmulator\n"
 "you can pass the command line that should be run in the terminal)."
-msgstr "Егер сіз --launch опциясын көрсетпесеңіз, exo-open көрсетілген URL-ды\nсәйкес URL өндеуіштермен ашады. Немесе, --launch опциясы көрсетілсе,\nжөнелтілетін таңдамалы қолданбаны таңдай аласыз, және қосымша\nпараметрлерді көрсете аласыз (мыс. терминал эмуляторы үшін терминалда\nорындалатын командалық жол болуы мүмкін)."
+msgstr "--launch опциясын көрсетпесеңіз, exo-open барлық көрсетілген URL\nадрестерін таңдаулы URL өңдегіштерімен ашады. Ал --launch опциясын\nкөрсетсеңіз, іске қосылатын таңдаулы қолданбаны таңдап, оған қосымша\nпараметрлер бере аласыз. Мысалы, TerminalEmulator үшін терминалда\nорындалатын командалық жолды беруге болады."
 
 #: exo-open/main.c:349
 #, c-format
 msgid ""
 "Launching desktop files is not supported when %s is compiled without GIO-"
 "Unix features."
-msgstr "%s нұсқасы GIO-Unix мүмкіндіктерінсіз жиналған кезде desktop файлдарын жөнелтуге болмайды."
+msgstr "%s GIO-Unix мүмкіндіктерінсіз құрастырылса, .desktop файлдарын іске қосуға қолдау көрсетілмейді."
 
 #: exo-open/main.c:423
 #, c-format
 msgid "Failed to launch preferred application for category \"%s\"."
-msgstr "\"%s\" санаты үшін таңдамалы қолданбаны жөнелту сәтсіз аяқталды."
+msgstr "«%s» санаты үшін таңдаулы қолданбаны іске қосу сәтсіз аяқталды."
 
 #: exo-open/main.c:724
 #, c-format
 msgid "Unable to detect the URI-scheme of \"%s\"."
-msgstr "\"%s\" үшін URI-схемасын анықтау мүмкін емес."
+msgstr "«%s» үшін URI схемасын анықтау мүмкін емес."
 
 #: exo-open/main.c:738
 msgid "Failed to open URI."
